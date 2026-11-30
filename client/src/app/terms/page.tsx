@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteShell } from "@/components/site-shell";
+
+export const metadata: Metadata = {
+  title: "Terms of Use",
+  description: "Read the StudioSpace marketplace terms covering listings, creative-space bookings, account use and responsibilities.",
+  alternates: { canonical: "/terms" },
+};
 
 export default function TermsPage() {
   return (
